@@ -1,0 +1,42 @@
+/* style.css */
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2 {
+    color: #006400; /* Verde escuro para títulos */
+}
+
+/* Estilo para os cards de produtos */
+.card {
+    border: none; /* Remove a borda padrão do card */
+    transition: transform 0.3s ease-in-out; /* Adiciona uma transição suave */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito de elevação ao passar o mouse */
+}
+
+.card-img-top {
+    border-radius: 5px;
+    justify-content: center;
+    width: 350px;
+    height: 400px;
+    overflow: hidden;
+    margin: 10px;
+}
+
+/* Estilo para o botão "Detalhes" */
+.btn-detalhes {
+    background-color: #008000; /* Um verde vibrante */
+    color: white;
+    font-weight: bold;
+    border-radius: 50px; /* Borda arredondada para o botão */
+    transition: background-color 0.3s;
+}
+
+.btn-detalhes:hover {
+    background-color: #004d00; /* Verde mais escuro ao passar o mouse */
+}
